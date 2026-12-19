@@ -1,0 +1,27 @@
+[submodule "refs/evolution/deap"]
+	path = refs/evolution/deap
+	url = https://github.com/DEAP/deap.git
+[submodule "refs/evolution/neat-python"]
+	path = refs/evolution/neat-python
+	url = https://github.com/CodeReclaimers/neat-python.git
+[submodule "refs/ml/pytorch"]
+	path = refs/ml/pytorch
+	url = https://github.com/pytorch/pytorch.git
+[submodule "refs/ml/scikit-learn"]
+	path = refs/ml/scikit-learn
+	url = https://github.com/scikit-learn/scikit-learn.git
+[submodule "refs/ui/lit"]
+	path = refs/ui/lit
+	url = https://github.com/lit/lit.git
+[submodule "refs/ui/preact"]
+	path = refs/ui/preact
+	url = https://github.com/preactjs/preact.git
+[submodule "refs/ui/svelte"]
+	path = refs/ui/svelte
+	url = https://github.com/sveltejs/svelte.git
+[submodule "refs/fitness/playwright"]
+	path = refs/fitness/playwright
+	url = https://github.com/microsoft/playwright.git
+[submodule "refs/fitness/puppeteer"]
+	path = refs/fitness/puppeteer
+	url = https://github.com/puppeteer/puppeteer.git
